@@ -17,11 +17,30 @@ a|
 
 .Presented at:
 
-* FOSDEM 2026 https://youtu.be/_8rT5h8DHIM[youtu.be/_8rT5h8DHIM]
+* **31.01.2026 FOSDEM 2026** https://youtu.be/_8rT5h8DHIM[youtu.be/_8rT5h8DHIM]
 a|
 
 image::fosdem26.jpg[fitrect="{fitrect}"]
 |===
+
+
+=== Beyond %: a practical guide to coverage metrics (and when to ignore them)
+
+
+[{cols},{grid}]
+|===
+a|
+* Description: https://m.devoxx.com/events/voxxedlu2026/talks/4507/details
+
+.Presented at:
+
+* **19.06.2026 Voxxed Days Luxembbourg 2026** https://youtu.be/mVF6nc5ULV4[youtu.be/mVF6nc5ULV4]
+* 28.05.2023 DevClub local meetup, Tallinn (in Russian) https://youtu.be/cGpxbPUD3zw[youtu.be/cGpxbPUD3zw]
+a|
+
+image::lux2026.jpg[fitrect="{fitrect}"]
+|===
+
 
 
 == 2024
