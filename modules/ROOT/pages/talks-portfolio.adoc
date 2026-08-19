@@ -31,6 +31,7 @@ image::fosdem26.jpg[fitrect="{fitrect}"]
 |===
 a|
 * Description: https://m.devoxx.com/events/voxxedlu2026/talks/4507/details
+* Slides: https://inponomarev.github.io/coverage-talk/[inponomarev.github.io/coverage-talk/]
 
 .Presented at:
 
