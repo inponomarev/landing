@@ -22,7 +22,7 @@ https://github.com/inponomarev/java-mipt[icon:github[] Source code] of slides an
 |Slides
 
 |1
-|Overview of the history, features, and facilities of Java ecosystem
+|Java: history, platform, ecosystem
 |https://www.youtube.com/watch?v=DtCf1rU-ZlA[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides01/[icon:chalkboard[],window=_blank]
 |
@@ -30,28 +30,28 @@ https://github.com/inponomarev/java-mipt[icon:github[] Source code] of slides an
 
 
 |2
-|Maven project. Primitive types. Operators. Arrays. Execution control
+|Maven. Types and operators. Arrays. Control flow
 |https://www.youtube.com/watch?v=M9THtphWurM[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides02/[icon:chalkboard[],window=_blank]
 |
 | https://inponomarev.github.io/java-mipt/slides02/index-en.html[icon:chalkboard[],window=_blank]
 
 |3
-|Classes. Fields, methods, constructors. Encapsulation, inheritance, polymorphism
+|Classes and objects. Inheritance
 |https://www.youtube.com/watch?v=R3Alfurz-WQ[icon:youtube[]]
 | https://inponomarev.github.io/java-mipt/slides03/[icon:chalkboard[],window=_blank]
 |
 | https://inponomarev.github.io/java-mipt/slides03/index-en.html[icon:chalkboard[],window=_blank]
 
 |4
-|Enums, ==, instanceof and pattern matching, equals/hashCode. Exceptions
+|Interfaces, enums, records. Pattern matching. The Object class. Exceptions
 |https://www.youtube.com/watch?v=hNgapyxiwVM[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides04/[icon:chalkboard[],window=_blank]
 |https://youtu.be/Ie40-C7ZfiM[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides04/index-en.html[icon:chalkboard[],window=_blank]
 
 |5
-|Exceptions. Strings. Wrapper classes. IO classes. DateTime API
+|Strings and regular expressions. Wrapper types. I/O. DateTime API
 |https://www.youtube.com/watch?v=XmctM5WMm2s[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides05/[icon:chalkboard[],window=_blank]
 |
@@ -69,7 +69,7 @@ https://www.youtube.com/watch?v=BMbZm_r52Ho[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides06/index-en.html[icon:chalkboard[],window=_blank]
 
 |7
-|Collections API. Lambdas
+|Collections API
 |https://www.youtube.com/watch?v=IaJOPGV3-ww[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides07/[icon:chalkboard[],window=_blank]
 |_Collections API:_ +
@@ -79,28 +79,28 @@ https://youtu.be/aURwUr7dij8[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides07/index-en.html[icon:chalkboard[],window=_blank]
 
 |8
-|Method references. JDBC
+|Lambdas and functional interfaces. JDBC
 |https://www.youtube.com/watch?v=b2EqnwI7F7Y[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides08/[icon:chalkboard[],window=_blank]
 |
 |https://inponomarev.github.io/java-mipt/slides08/index-en.html[icon:chalkboard[],window=_blank]
 
 |9
-|Streams API
+|Streams API. Optional
 |https://www.youtube.com/watch?v=B6tzGtOitPA[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides09/[icon:chalkboard[],window=_blank]
 |https://youtu.be/PRuLWeM_6wU[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides09/index-en.html[icon:chalkboard[],window=_blank]
 
 |10
-|Java Concurrency (part 1)
+|Java Concurrency, part 1: synchronization and deadlocks
 |https://www.youtube.com/watch?v=hxWLytUZyB4[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides10/[icon:chalkboard[],window=_blank]
 |https://www.youtube.com/watch?v=eYSB3faBSrI[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides10/index-en.html[icon:chalkboard[],window=_blank]
 
 |11
-|Java Concurrency (part 2)
+|Java Concurrency, part 2: from executors to virtual threads
 |https://www.youtube.com/watch?v=2qrSLjl6eFs[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides11/[icon:chalkboard[],window=_blank]
 |https://www.youtube.com/watch?v=yOTfCDdzdyU[icon:youtube[]]
@@ -114,7 +114,7 @@ https://youtu.be/aURwUr7dij8[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides12/index-en.html[icon:chalkboard[],window=_blank]
 
 |13
-|From Singleton to DI. DI container working principles. Spring Framework
+|From Singleton to Dependency Injection. Spring DI
 |https://www.youtube.com/watch?v=KEerit0BP1o[icon:youtube[]]
 |https://inponomarev.github.io/java-mipt/slides13/[icon:chalkboard[],window=_blank]
 |
